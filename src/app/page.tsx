@@ -2,11 +2,17 @@
 
 import { useEffect, useState } from "react";
 import { BarChart3, Home, Info, Trophy, Users } from "lucide-react";
+import { Unbounded } from "next/font/google";
 import { HomeView } from "@/components/HomeView";
 import { LeaderboardView } from "@/components/LeaderboardView";
 import { StatsView } from "@/components/StatsView";
 import { PesertaView } from "@/components/PesertaView";
 import { InfoView } from "@/components/InfoView";
+
+const unbounded = Unbounded({
+  subsets: ["latin"],
+  weight: ["600", "700"],
+});
 
 type AppTab = "home" | "leaderboard" | "stats" | "peserta" | "info";
 
@@ -14,8 +20,8 @@ const TABS: { id: AppTab; label: string; mobileLabel: string; icon: typeof Troph
   { id: "home", label: "Home", mobileLabel: "Home", icon: Home },
   { id: "leaderboard", label: "Leaderboard", mobileLabel: "Rank", icon: Trophy },
   { id: "stats", label: "Statistik", mobileLabel: "Stats", icon: BarChart3 },
-  { id: "peserta", label: "Peserta", mobileLabel: "Peserta", icon: Users },
-  { id: "info", label: "Info", mobileLabel: "Info", icon: Info },
+  { id: "peserta", label: "Peserta", mobileLabel: "Users", icon: Users },
+  { id: "info", label: "Info", mobileLabel: "Information", icon: Info },
 ];
 
 export default function HomePage() {
@@ -43,20 +49,22 @@ export default function HomePage() {
   }, [isMoving]);
 
   useEffect(() => {
-    window.scrollTo({ top: 0, left: 0, behavior: "instant" });
+    window.scrollTo({ top: 0, left: 0, behavior: "auto" });
   }, [activeTab]);
 
   return (
-    <div className="min-h-screen flex flex-col bg-[#111111] pb-24 md:pb-8">
+    <div className="min-h-screen flex flex-col bg-[#07080b] pb-24 md:pb-8">
       {/* Top Navbar (centered on mobile, hidden on mobile when Leaderboard tab is active) */}
       <header
-        className={`sticky top-0 z-30 border-b border-[#2c2c2c] bg-[#111111]/95 backdrop-blur-md ${
+        className={`sticky top-0 z-30 border-b border-white/10 bg-[#07080b]/95 backdrop-blur-md ${
           activeTab === "leaderboard" ? "hidden md:block" : "block"
         }`}
       >
-        <div className="max-w-[1340px] mx-auto px-4 h-14 flex items-center justify-center md:justify-between gap-4">
+        <div className="max-w-[1180px] mx-auto px-4 h-14 flex items-center justify-center md:justify-between gap-4">
           <div className="flex items-center">
-            <h1 className="text-base font-bold text-[#f4f4f5] tracking-tight">
+            <h1
+              className={`${unbounded.className} text-base font-bold text-[#f5f7fa] tracking-tight`}
+            >
               Setrum Labs
             </h1>
           </div>
@@ -73,8 +81,8 @@ export default function HomePage() {
                   onClick={() => handleTabChange(tab.id)}
                   className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-semibold border transition-colors ${
                     isActive
-                      ? "bg-[#262626] text-[#f4f4f5] border-[#3f3f46]"
-                      : "bg-transparent text-[#a1a1aa] border-transparent hover:text-[#f4f4f5] hover:bg-[#181818]"
+                      ? "bg-[#151922] text-[#f5f7fa] border-white/15"
+                      : "bg-transparent text-[#9aa3b2] border-transparent hover:text-[#f5f7fa] hover:bg-[#1b1b1b]"
                   }`}
                 >
                   <Icon className={`w-3.5 h-3.5 ${isActive ? "animate-icon-pop" : ""}`} />
@@ -83,12 +91,22 @@ export default function HomePage() {
               );
             })}
           </nav>
+
+          {/* Desktop CTA pill (konten.com-style) */}
+          <a
+            href="https://instagram.com/mhmdikhsxn"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="hidden md:inline-flex items-center px-4 py-1.5 rounded-full border border-white/25 bg-white/5 text-[11px] font-bold uppercase tracking-[0.1em] text-[#f5f7fa] hover:bg-[#f5f7fa] hover:text-[#07080b] hover:border-[#f5f7fa] transition-colors"
+          >
+            @mhmdikhsxn
+          </a>
         </div>
       </header>
 
       {/* Main Content */}
       <main
-        className={`flex-1 max-w-[1340px] w-full mx-auto ${
+        className={`flex-1 max-w-[1180px] w-full mx-auto ${
           activeTab === "leaderboard" ? "px-0 py-0 md:px-4 md:py-4" : "px-4 py-4"
         }`}
       >
@@ -105,16 +123,32 @@ export default function HomePage() {
         </div>
       </main>
 
+      {/* Desktop Footer (konten.com-style credit) */}
+      <footer className="hidden md:block border-t border-white/5">
+        <div className="max-w-[1180px] mx-auto px-4 py-6 flex items-center justify-between gap-3 text-xs text-[#9aa3b2]">
+          <span>Setrum Labs &bull; Rekap Nilai TKA XII TM A</span>
+          <a
+            href="https://instagram.com/mhmdikhsxn"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full border border-white/10 bg-[#1b1b1b] text-[#f5f7fa] font-semibold hover:border-white/30 hover:bg-[#151922] transition-colors"
+          >
+            <span>Created by @mhmdikhsxn</span>
+            <span aria-hidden="true">&nearr;</span>
+          </a>
+        </div>
+      </footer>
+
       {/* Mobile Floating Capsule Bottom Tab Bar with Sliding Indicator */}
       <nav
-        className="md:hidden fixed bottom-4 inset-x-3 z-30 mx-auto max-w-md rounded-full border border-[#2c2c2c] bg-[#181818]/90 backdrop-blur-xl p-1.5 shadow-[0_10px_30px_rgba(0,0,0,0.65)]"
+        className="md:hidden fixed bottom-4 inset-x-3 z-30 mx-auto max-w-md rounded-full border border-white/10 bg-[#1b1b1b]/90 backdrop-blur-xl p-1.5 shadow-[0_10px_30px_rgba(0,0,0,0.65)]"
         aria-label="Navigasi utama"
       >
         <div className="relative grid grid-cols-5">
           {/* Magnetic / Gooey Sliding Active Capsule */}
           <div
             aria-hidden="true"
-            className={`pointer-events-none absolute inset-y-0 rounded-full bg-[#f4f4f5] shadow-sm ${
+            className={`pointer-events-none absolute inset-y-0 rounded-full bg-[#f2f2f2] shadow-sm ${
               isMoving ? "scale-y-[0.88]" : "scale-y-100"
             }`}
             style={{
@@ -135,7 +169,7 @@ export default function HomePage() {
                 type="button"
                 onClick={() => handleTabChange(tab.id)}
                 className={`relative z-10 flex flex-col items-center justify-center py-2 rounded-full text-[10px] font-semibold transition-colors duration-200 ${
-                  isActive ? "text-[#111111]" : "text-[#a1a1aa] hover:text-[#f4f4f5]"
+                  isActive ? "text-[#1b1b1b]" : "text-[#9aa3b2] hover:text-[#f5f7fa]"
                 }`}
               >
                 <Icon

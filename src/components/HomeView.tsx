@@ -1,11 +1,46 @@
 import Link from "next/link";
-import { ArrowRight, BarChart3, Trophy, Users } from "lucide-react";
+import { Unbounded } from "next/font/google";
+import { ArrowUpRight } from "lucide-react";
 import { STUDENTS, getIstimewaAchievers, getOverallStats, getSubjectStats } from "@/lib/tka";
-import { CategoryBadge } from "./CategoryBadge";
+
+const unbounded = Unbounded({
+  subsets: ["latin"],
+  weight: ["600", "700"],
+});
 
 interface HomeViewProps {
   onNavigateTab: (tab: "leaderboard" | "stats" | "peserta" | "info") => void;
 }
+
+const HOME_REVEAL_STYLES = `
+  @keyframes homeTextReveal {
+    0% {
+      opacity: 0;
+      transform: translate3d(0, 14px, 0);
+      filter: blur(4px);
+    }
+    100% {
+      opacity: 1;
+      transform: translate3d(0, 0, 0);
+      filter: blur(0);
+    }
+  }
+
+  .home-reveal {
+    opacity: 0;
+    will-change: transform, opacity, filter;
+    animation: homeTextReveal 680ms cubic-bezier(0.22, 1, 0.36, 1) var(--reveal-delay, 0ms) both;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .home-reveal {
+      opacity: 1;
+      filter: none;
+      transform: none;
+      animation: none;
+    }
+  }
+`;
 
 export function HomeView({ onNavigateTab }: HomeViewProps) {
   const overall = getOverallStats(STUDENTS);
@@ -13,166 +48,111 @@ export function HomeView({ onNavigateTab }: HomeViewProps) {
   const istimewaList = getIstimewaAchievers(STUDENTS);
 
   return (
-    <div className="max-w-5xl mx-auto space-y-4">
-      {/* Intro Banner */}
-      <section className="rounded-xl bg-[#181818] border border-[#2c2c2c] p-5 sm:p-6">
-        <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
-          <div className="space-y-1.5">
-            <span className="inline-block px-2.5 py-0.5 rounded-md bg-[#262626] border border-[#2c2c2c] text-[11px] font-semibold text-[#d4d4d8]">
-              Setrum Labs &bull; XII TM A
-            </span>
-            <h2 className="text-xl sm:text-2xl font-bold text-[#f4f4f5] tracking-tight">
-              Pusat Informasi &amp; Rekap Nilai TKA
-            </h2>
-            <p className="text-xs sm:text-sm text-[#a1a1aa] max-w-2xl leading-relaxed">
-              Ringkasan hasil Tes Kemampuan Akademik (TKA) kelas XII TM A yang mencakup peringkat
-              peserta, statistik mata pelajaran, dan rincian capaian nilai masing-masing murid.
-            </p>
-          </div>
+    <div className="max-w-2xl mx-auto px-2 py-6 sm:py-10 space-y-7">
+      <style>{HOME_REVEAL_STYLES}</style>
 
-          <div className="flex flex-wrap sm:flex-nowrap gap-2 shrink-0">
-            <button
-              type="button"
-              onClick={() => onNavigateTab("leaderboard")}
-              className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg bg-[#f4f4f5] text-[#111111] text-xs font-bold hover:bg-white transition-colors"
-            >
-              <Trophy className="w-3.5 h-3.5" />
-              <span>Leaderboard</span>
-            </button>
-            <button
-              type="button"
-              onClick={() => onNavigateTab("stats")}
-              className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg bg-[#111111] border border-[#2c2c2c] text-[#f4f4f5] text-xs font-semibold hover:bg-[#222222] transition-colors"
-            >
-              <BarChart3 className="w-3.5 h-3.5" />
-              <span>Statistik</span>
-            </button>
-          </div>
-        </div>
-      </section>
+      <header className="space-y-2.5">
+        <h1
+          style={{ "--reveal-delay": "40ms" } as React.CSSProperties}
+          className={`home-reveal ${unbounded.className} text-2xl sm:text-3xl font-semibold tracking-tight text-[#f5f7fa]`}
+        >
+          Selamat datang,
+        </h1>
+        <p
+          style={{ "--reveal-delay": "130ms" } as React.CSSProperties}
+          className="home-reveal text-sm leading-relaxed text-[#8e96a4]"
+        >
+          Ringkasan terstruktur hasil Tes Kemampuan Akademik kelas XII TM A, mencakup peringkat peserta, sebaran nilai per mata pelajaran, dan rincian capaian individu.
+        </p>
+      </header>
 
-      {/* Ringkasan Angka */}
-      <section className="grid grid-cols-2 lg:grid-cols-4 gap-3">
-        <div className="rounded-xl bg-[#181818] border border-[#2c2c2c] p-4">
-          <div className="text-[11px] uppercase tracking-wider text-[#a1a1aa]">Total Peserta</div>
-          <div className="text-2xl font-bold text-[#f4f4f5] tabular-nums mt-1">
-            {overall.totalStudents} Murid
-          </div>
-          <div className="text-[11px] text-[#71717a] mt-1">Kelas XII TM A</div>
-        </div>
-
-        <div className="rounded-xl bg-[#181818] border border-[#2c2c2c] p-4">
-          <div className="text-[11px] uppercase tracking-wider text-[#a1a1aa]">Rata-rata Kelas</div>
-          <div className="text-2xl font-bold text-[#f4f4f5] tabular-nums mt-1">
-            {overall.classAvg.toFixed(2)}
-          </div>
-          <div className="text-[11px] text-[#71717a] mt-1 tabular-nums">
-            Median {overall.medianAvg.toFixed(2)}
-          </div>
-        </div>
-
-        <div className="rounded-xl bg-[#181818] border border-[#2c2c2c] p-4">
-          <div className="text-[11px] uppercase tracking-wider text-[#a1a1aa]">Mata Pelajaran</div>
-          <div className="text-2xl font-bold text-[#f4f4f5] tabular-nums mt-1">
-            {subjects.length} Mapel
-          </div>
-          <div className="text-[11px] text-[#71717a] mt-1 tabular-nums">
-            {overall.totalSubjectEntries} entri nilai
-          </div>
-        </div>
-
-        <div className="rounded-xl bg-[#181818] border border-[#2c2c2c] p-4">
-          <div className="text-[11px] uppercase tracking-wider text-[#a1a1aa]">Predikat Istimewa</div>
-          <div className="text-2xl font-bold text-[#f4f4f5] tabular-nums mt-1">
-            {istimewaList.length} Nilai
-          </div>
-          <div className="text-[11px] text-[#71717a] mt-1">Capaian tertinggi</div>
-        </div>
-      </section>
-
-      {/* Highlight Tertinggi & Akses Cepat */}
-      <section className="grid grid-cols-1 md:grid-cols-2 gap-3">
+      <p
+        style={{ "--reveal-delay": "220ms" } as React.CSSProperties}
+        className="home-reveal text-xs sm:text-[13px] leading-relaxed text-[#d4d4d8] tabular-nums"
+      >
+        Rekapitulasi mencakup{" "}
+        <strong className="text-[#f5f7fa] font-medium">{overall.totalStudents}</strong> peserta
+        aktif, rata-rata kelas{" "}
+        <strong className="text-[#f5f7fa] font-medium">{overall.classAvg.toFixed(2)}</strong>{" "}
+        (median {overall.medianAvg.toFixed(2)}), serta{" "}
+        <strong className="text-[#f5f7fa] font-medium">{subjects.length}</strong> mata pelajaran (
+        {overall.totalSubjectEntries} entri) dengan{" "}
+        <strong className="text-[#f5f7fa] font-medium">5</strong> perolehan predikat Istimewa.
         {overall.topStudent && (
-          <Link
-            href={`/details/${overall.topStudent.slug}`}
-            className="rounded-xl bg-[#181818] border border-[#2c2c2c] hover:border-[#3f3f46] hover:bg-[#222222] p-4 transition-colors flex items-center justify-between gap-3"
-          >
-            <div className="min-w-0">
-              <div className="text-[11px] font-semibold uppercase tracking-wider text-[#a1a1aa]">
-                Peringkat #1 Tertinggi
-              </div>
-              <div className="text-base font-bold text-[#f4f4f5] mt-1 truncate">
-                {overall.topStudent.nama}
-              </div>
-              <div className="text-xs text-[#a1a1aa] mt-0.5 tabular-nums">
-                Rata-rata {overall.topStudent.avg.toFixed(2)} &bull; {overall.topStudent.istimewaCount} Istimewa
-              </div>
-            </div>
-            <ArrowRight className="w-4 h-4 text-[#a1a1aa] shrink-0" />
-          </Link>
+          <>
+            {" "}
+            Capaian tertinggi sementara tercatat atas nama{" "}
+            <Link
+              href={`/details/${overall.topStudent.slug}`}
+              className="text-[#f5f7fa] underline underline-offset-4 hover:opacity-80"
+            >
+              {overall.topStudent.nama}
+            </Link>{" "}
+            dengan rata-rata{" "}
+            <span className="font-bold underline">
+              {overall.topStudent.avg.toFixed(2)}
+            </span>
+          </>
         )}
+      </p>
 
+      <nav
+        style={{ "--reveal-delay": "310ms" } as React.CSSProperties}
+        className="home-reveal flex flex-wrap items-center gap-x-5 gap-y-2 text-xs"
+      >
+        <button
+          type="button"
+          onClick={() => onNavigateTab("leaderboard")}
+          className="inline-flex items-center gap-1 text-[#f5f7fa] hover:underline underline-offset-4 cursor-pointer"
+        >
+          <span>Leaderboard</span>
+          <ArrowUpRight className="w-3.5 h-3.5 text-[#71717a]" />
+        </button>
+        <button
+          type="button"
+          onClick={() => onNavigateTab("stats")}
+          className="inline-flex items-center gap-1 text-[#a1a1aa] hover:text-[#f5f7fa] transition-colors cursor-pointer"
+        >
+          <span>Statistik</span>
+          <ArrowUpRight className="w-3.5 h-3.5 text-[#71717a]" />
+        </button>
         <button
           type="button"
           onClick={() => onNavigateTab("peserta")}
-          className="text-left rounded-xl bg-[#181818] border border-[#2c2c2c] hover:border-[#3f3f46] hover:bg-[#222222] p-4 transition-colors flex items-center justify-between gap-3"
+          className="inline-flex items-center gap-1 text-[#a1a1aa] hover:text-[#f5f7fa] transition-colors cursor-pointer"
         >
-          <div className="min-w-0">
-            <div className="text-[11px] font-semibold uppercase tracking-wider text-[#a1a1aa]">
-              Direktori Peserta
-            </div>
-            <div className="text-base font-bold text-[#f4f4f5] mt-1">
-              Lihat Daftar Semua Murid
-            </div>
-            <div className="text-xs text-[#a1a1aa] mt-0.5">
-              Cari nama, filter kategori, dan buka rincian nilai per peserta
-            </div>
-          </div>
-          <Users className="w-4 h-4 text-[#a1a1aa] shrink-0" />
+          <span>Direktori Peserta</span>
+          <ArrowUpRight className="w-3.5 h-3.5 text-[#71717a]" />
         </button>
-      </section>
+      </nav>
 
-      {/* Informasi Penting & Keterangan Kategori */}
-      <section className="grid grid-cols-1 lg:grid-cols-2 gap-4">
-        <div className="rounded-xl bg-[#181818] border border-[#2c2c2c] p-5">
-          <h3 className="text-sm font-bold text-[#f4f4f5] mb-3">Informasi Penting</h3>
-          <ul className="space-y-2 text-[13px] text-[#a1a1aa] list-disc pl-5 leading-relaxed">
-            <li>
-              Hasil TKA yang ditampilkan bukan Sertifikat Hasil Tes Kemampuan Akademik (SHTKA) resmi.
-            </li>
-            <li>
-              Simbol <code className="px-1.5 py-0.5 rounded bg-[#262626] text-[#f4f4f5]">(-)</code>{" "}
-              menunjukkan peserta tidak mengikuti pelaksanaan TKA pada mata pelajaran tersebut.
-            </li>
-            <li>
-              Simbol <code className="px-1.5 py-0.5 rounded bg-[#262626] text-[#f4f4f5]">(--)</code>{" "}
-              menunjukkan peserta berhasil login tetapi tidak mengerjakan soal.
-            </li>
-          </ul>
-        </div>
+      <p
+        style={{ "--reveal-delay": "390ms" } as React.CSSProperties}
+        className="home-reveal text-xs leading-relaxed text-[#71717a]"
+      >
+        Catatan: Rekap ini bukan Sertifikat Hasil Tes Kemampuan Akademik (SHTKA) resmi. Tanda{" "}
+        <span className="text-[#d4d4d8]">(-)</span> berarti tidak mengikuti mapel terkait, dan{" "}
+        <span className="text-[#d4d4d8]">(--)</span> berarti login tanpa mengerjakan soal. Predikat
+        terbagi atas Istimewa, Baik, Memadai, dan Kurang.
+      </p>
 
-        <div className="rounded-xl bg-[#181818] border border-[#2c2c2c] p-5">
-          <h3 className="text-sm font-bold text-[#f4f4f5] mb-3">Keterangan Kategori Nilai</h3>
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-xs text-[#a1a1aa]">
-            <div className="rounded-lg bg-[#111111] border border-[#2c2c2c] p-3 flex items-center justify-between gap-2">
-              <span>Capaian tertinggi</span>
-              <CategoryBadge kategori="Istimewa" />
-            </div>
-            <div className="rounded-lg bg-[#111111] border border-[#2c2c2c] p-3 flex items-center justify-between gap-2">
-              <span>Di atas standar</span>
-              <CategoryBadge kategori="Baik" />
-            </div>
-            <div className="rounded-lg bg-[#111111] border border-[#2c2c2c] p-3 flex items-center justify-between gap-2">
-              <span>Memenuhi standar</span>
-              <CategoryBadge kategori="Memadai" />
-            </div>
-            <div className="rounded-lg bg-[#111111] border border-[#2c2c2c] p-3 flex items-center justify-between gap-2">
-              <span>Perlu evaluasi</span>
-              <CategoryBadge kategori="Kurang" />
-            </div>
-          </div>
-        </div>
-      </section>
+      <footer
+        style={{ "--reveal-delay": "470ms" } as React.CSSProperties}
+        className="home-reveal pt-4 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-1 text-[11px] text-[#71717a] tabular-nums"
+      >
+        <span>
+          Developed by{" "}
+          <a
+            href="https://instagram.com/mhmdikhsxn"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="font-medium text-[#d4d4d8] hover:text-[#f5f7fa] underline underline-offset-4 transition-colors"
+          >
+            @mhmdikhsxn
+          </a>
+        </span>
+        <span>&copy; 2027 SXN Studio. All rights reserved.</span>
+      </footer>
     </div>
   );
 }

@@ -2,12 +2,13 @@ import type { Metadata, Viewport } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Setrum Labs — Rekap Nilai TKA",
-  description: "Leaderboard, Statistik Mata Pelajaran, dan Rekap Hasil Tes Kemampuan Akademik",
+  title: "Setrum Labs — Rekap Nilai TKA XII TM A",
+  description:
+    "Pusat informasi & rekap nilai TKA kelas XII TM A: leaderboard, statistik mata pelajaran, dan rincian capaian nilai per murid.",
 };
 
 export const viewport: Viewport = {
-  themeColor: "#111111",
+  themeColor: "#07080b",
 };
 
 export default function RootLayout({
@@ -17,7 +18,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="id" className="dark">
-      <body className="min-h-screen bg-[#111111] text-[#f4f4f5] antialiased selection:bg-zinc-700 selection:text-white">
+      <body className="min-h-screen bg-[#07080b] text-[#f5f7fa] antialiased selection:bg-zinc-700 selection:text-white">
         {children}
       </body>
     </html>

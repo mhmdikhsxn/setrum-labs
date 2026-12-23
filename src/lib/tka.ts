@@ -22,6 +22,7 @@ export interface Student extends StudentRaw {
   key: string;
   slug: string;
   initials: string;
+  shortName: string;
   rank: number;
   istimewaCount: number;
   baikCount: number;
@@ -85,6 +86,35 @@ export function getInitials(name: string): string {
   return (parts[0][0] + parts[parts.length - 1][0]).toUpperCase();
 }
 
+function titleCase(word: string): string {
+  const lower = word.toLowerCase();
+  return lower.charAt(0).toUpperCase() + lower.slice(1);
+}
+
+/**
+ * Nama ringkas untuk podium / kartu sempit.
+ * "MUHAMMAD IKHSAN" -> "M. Ikhsan"
+ * "REYHAN RIZKI ALBARKAH" -> "Reyhan R.A"
+ * "FUAD SAIFUDDIN" -> "Fuad S"
+ */
+export function getShortName(name: string): string {
+  const parts = name.trim().split(/\s+/).filter(Boolean);
+  if (parts.length === 0) return "?";
+  if (parts.length === 1) return titleCase(parts[0]);
+
+  const first = parts[0].toLowerCase();
+  if (first === "muhammad" || first === "mohammad" || first === "mochamad" || first === "mochammad") {
+    return `M. ${titleCase(parts[1])}`;
+  }
+
+  const restInitials = parts
+    .slice(1)
+    .map((p) => p.charAt(0).toUpperCase())
+    .join(".");
+
+  return `${titleCase(parts[0])} ${restInitials}`;
+}
+
 export function formatShortMapel(mapel: string): string {
   const map: Record<string, string> = {
     "Bahasa Indonesia": "B. Indonesia",
@@ -137,6 +167,7 @@ export const STUDENTS: Student[] = sortedByAvg.map((s, idx) => {
     key: `${idx}__${s.nama}`,
     slug: toSlug(s.nama),
     initials: getInitials(s.nama),
+    shortName: getShortName(s.nama),
     rank: idx + 1,
     istimewaCount: counts.istimewa,
     baikCount: counts.baik,

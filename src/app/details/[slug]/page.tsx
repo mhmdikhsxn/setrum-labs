@@ -1,9 +1,25 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { Unbounded } from "next/font/google";
 import { ChevronLeft } from "lucide-react";
 import { STUDENTS, getStudentBySlug } from "@/lib/tka";
 import { CategoryBadge } from "@/components/CategoryBadge";
+
+const unbounded = Unbounded({
+  subsets: ["latin"],
+  weight: ["600", "700"],
+});
+
+const canvasClass =
+  "rounded-2xl bg-[#1b1b1b] bg-[linear-gradient(180deg,rgba(0,0,0,0.42)_0%,rgba(0,0,0,0.25)_100%)] border border-white/[0.07]";
+
+function maskNisn(nisn: string): string {
+  const clean = nisn.trim();
+  if (!clean) return "••••";
+  if (clean.length <= 4) return "*".repeat(clean.length);
+  return `${clean.slice(0, 2)}${"*".repeat(clean.length - 4)}${clean.slice(-2)}`;
+}
 
 interface DetailPageProps {
   params: Promise<{ slug: string }>;
@@ -34,32 +50,37 @@ export default async function DetailPage({ params }: DetailPageProps) {
   }
 
   return (
-    <div className="min-h-screen bg-[#111111] text-[#f4f4f5] pb-12">
+    <div className="min-h-screen bg-[#07080b] text-[#f5f7fa] pb-12">
       {/* Top Navbar */}
-      <header className="sticky top-0 z-30 border-b border-[#2c2c2c] bg-[#111111]/95 backdrop-blur-md">
+      <header className="sticky top-0 z-30 border-b border-white/[0.07] bg-[#07080b]/95 backdrop-blur-md">
         <div className="max-w-4xl mx-auto px-4 h-14 flex items-center justify-between gap-4">
           <Link
             href="/"
-            className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#a1a1aa] hover:text-[#f4f4f5] transition-colors"
+            className="inline-flex items-center gap-1.5 text-xs font-medium text-[#8e96a4] hover:text-[#f5f7fa] transition-colors"
           >
             <ChevronLeft className="w-4 h-4" />
-            <span>Kembali ke Setrum Labs</span>
+            <span>Kembali ke Beranda</span>
           </Link>
-          <span className="text-xs text-[#a1a1aa] tabular-nums">
-            Peringkat #{student.rank} dari {STUDENTS.length}
+          <span className="text-xs text-[#71717a] tabular-nums">
+            Rank {student.rank} / {STUDENTS.length}
           </span>
         </div>
       </header>
 
-      <main className="max-w-4xl mx-auto px-4 py-5 space-y-4">
-        {/* Identity Card */}
-        <section className="rounded-xl bg-[#181818] border border-[#2c2c2c] p-5">
-          <div className="flex flex-wrap items-center justify-between gap-2 mb-2">
-            <span className="text-[11px] font-semibold uppercase tracking-wider text-[#a1a1aa]">
-              Identitas Peserta
-            </span>
-            <div className="flex items-center gap-2">
-              <span className="px-2.5 py-0.5 rounded-md bg-[#262626] border border-[#2c2c2c] text-[#d4d4d8] text-[11px] font-semibold tabular-nums">
+      <main className="max-w-4xl mx-auto px-4 py-5 space-y-3">
+     {/* Identity Card */}
+        <section className="rounded-2xl pt-6 bg-none bg-[linear-gradient(180deg,rgba(0,0,0,0.42)_0%,rgba(0,0,0,0.25)_100%)]  sm:p-6">
+         
+
+          <div className="text-center pb-6 mb-6 border-b border-white/[0.06]">
+            <h1
+              className={`${unbounded.className} text-lg sm:text-2xl font-semibold tracking-tight text-[#f5f7fa]`}
+            >
+              {student.nama}
+            </h1>
+
+            <div className="mt-2.5 flex flex-wrap items-center justify-center gap-2">
+              <span className="px-2.5 py-0.5 rounded-md bg-[#141414] border border-white/[0.07] text-[#d4d4d8] text-[11px] font-medium tabular-nums">
                 Peringkat #{student.rank}
               </span>
               {student.istimewaCount > 0 && (
@@ -68,41 +89,27 @@ export default async function DetailPage({ params }: DetailPageProps) {
             </div>
           </div>
 
-          <h1 className="text-xl sm:text-2xl font-bold text-[#f4f4f5] pb-3.5 mb-3.5 border-b border-[#2c2c2c]">
-            {student.nama}
-          </h1>
-
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm">
-            <div>
-              <div className="text-[11px] text-[#a1a1aa]">NISN</div>
-              <div className="font-semibold text-[#f4f4f5] tabular-nums">{student.nisn}</div>
-            </div>
-            <div>
-              <div className="text-[11px] text-[#a1a1aa]">Tanggal Lahir</div>
-              <div className="font-semibold text-[#f4f4f5]">{student.tgl_lahir}</div>
-            </div>
-          </div>
         </section>
 
         {/* Stats Row */}
-        <section className="grid grid-cols-3 gap-2.5">
-          <div className="rounded-xl bg-[#181818] border border-[#2c2c2c] p-4">
-            <div className="text-[11px] uppercase tracking-wider text-[#a1a1aa]">Rata-rata</div>
-            <div className="text-xl sm:text-2xl font-bold text-[#f4f4f5] tabular-nums mt-1">
+        <section className="grid grid-cols-3 gap-3">
+          <div className={`${canvasClass} px-4 py-4`}>
+            <div className="text-xl sm:text-2xl font-semibold text-[#f5f7fa] tabular-nums mt-1">
               {student.avg.toFixed(2)}
             </div>
+            <div className="text-[11px] text-[#71717a]">Rata-rata</div>
           </div>
-          <div className="rounded-xl bg-[#181818] border border-[#2c2c2c] p-4">
-            <div className="text-[11px] uppercase tracking-wider text-[#a1a1aa]">Tertinggi</div>
-            <div className="text-xl sm:text-2xl font-bold text-[#f4f4f5] tabular-nums mt-1">
+          <div className={`${canvasClass} px-4 py-4`}>
+            <div className="text-xl sm:text-2xl font-semibold text-[#f5f7fa] tabular-nums mt-1">
               {student.maxNilai.toFixed(2)}
             </div>
+            <div className="text-[11px] text-[#71717a]">Tertinggi</div>
           </div>
-          <div className="rounded-xl bg-[#181818] border border-[#2c2c2c] p-4">
-            <div className="text-[11px] uppercase tracking-wider text-[#a1a1aa]">Terendah</div>
-            <div className="text-xl sm:text-2xl font-bold text-[#a1a1aa] tabular-nums mt-1">
+          <div className={`${canvasClass} px-4 py-4`}>
+            <div className="text-xl sm:text-2xl font-semibold text-[#8e96a4] tabular-nums mt-1">
               {student.minNilai.toFixed(2)}
             </div>
+            <div className="text-[11px] text-[#71717a]">Terendah</div>
           </div>
         </section>
 
@@ -114,30 +121,40 @@ export default async function DetailPage({ params }: DetailPageProps) {
           <CategoryBadge kategori="Kurang" label={`Kurang: ${student.kurangCount}`} size="md" />
         </section>
 
-        {/* Results Table */}
-        <section className="rounded-xl bg-[#181818] border border-[#2c2c2c] overflow-hidden">
-          <div className="px-4 py-3.5 border-b border-[#2c2c2c]">
-            <h2 className="text-sm font-bold text-[#f4f4f5]">Hasil Tes</h2>
-          </div>
+      {/* Results Table */}
+        <section className={`${canvasClass} overflow-hidden`}>
+        
           <div className="overflow-x-auto">
-            <table className="w-full text-[13px] min-w-[420px]">
+            <table className="w-full text-[13px] md:min-w-[420px]">
               <thead>
-                <tr className="border-b border-[#2c2c2c] bg-[#141414] text-[#a1a1aa] text-[11px] uppercase tracking-wider">
-                  <th className="py-2.5 px-4 text-left w-12">No</th>
-                  <th className="py-2.5 px-4 text-left">Mata Pelajaran</th>
-                  <th className="py-2.5 px-4 text-right w-28">Nilai Akhir</th>
-                  <th className="py-2.5 px-4 text-right w-32">Kategori</th>
+                <tr className="border-b border-white/[0.06] bg-[#141414] text-[#71717a] text-[11px] uppercase tracking-wider">
+                  <th className="py-2.5 px-3 md:px-4 text-left w-11 md:w-12">No</th>
+                  <th className="py-2.5 px-3 md:px-4 text-left">
+                    <span className="md:hidden">Mapel & Nilai Akhir</span>
+                    <span className="hidden md:inline">Mata Pelajaran</span>
+                  </th>
+                  <th className="hidden md:table-cell py-2.5 px-4 text-right w-28">
+                    Nilai Akhir
+                  </th>
+                  <th className="py-2.5 px-3 md:px-4 text-right w-24 md:w-32">Kategori</th>
                 </tr>
               </thead>
-              <tbody className="divide-y divide-[#2c2c2c]">
+              <tbody className="divide-y divide-white/[0.06]">
                 {student.items.map((item) => (
-                  <tr key={item.no} className="hover:bg-[#222222]">
-                    <td className="py-3 px-4 text-[#a1a1aa] tabular-nums">{item.no}</td>
-                    <td className="py-3 px-4 font-medium text-[#f4f4f5]">{item.mapel}</td>
-                    <td className="py-3 px-4 text-right font-semibold text-[#f4f4f5] tabular-nums">
+                  <tr key={item.no} className="hover:bg-white/[0.02] transition-colors">
+                    <td className="py-3 px-3 md:px-4 text-[#71717a] tabular-nums align-top md:align-middle">
+                      {item.no}
+                    </td>
+                    <td className="py-3 px-3 md:px-4">
+                      <div className="font-medium text-[#f5f7fa]">{item.mapel}</div>
+                      <div className="md:hidden text-xs font-semibold text-[#a1a1aa] tabular-nums mt-0.5">
+                        {item.nilai.toFixed(2)}
+                      </div>
+                    </td>
+                    <td className="hidden md:table-cell py-3 px-4 text-right font-semibold text-[#f5f7fa] tabular-nums">
                       {item.nilai.toFixed(2)}
                     </td>
-                    <td className="py-3 px-4 text-right">
+                    <td className="py-3 px-3 md:px-4 text-right align-top md:align-middle">
                       <CategoryBadge kategori={item.kategori} />
                     </td>
                   </tr>
@@ -148,12 +165,21 @@ export default async function DetailPage({ params }: DetailPageProps) {
         </section>
 
         {/* Info Box */}
-        <section className="rounded-xl bg-[#181818] border border-[#2c2c2c] p-4 text-xs text-[#a1a1aa] leading-relaxed">
-          <div className="font-bold text-[#f4f4f5] mb-1.5">Informasi</div>
+        <section className={`pt-10 text-xs text-[#8e96a4] leading-relaxed`}>
+          <div className="text-[11px] font-medium uppercase tracking-wider text-[#a1a1aa] mb-2">
+            Informasi
+          </div>
           <ul className="list-disc pl-5 space-y-1">
-            <li>Hasil TKA yang ditampilkan bukan Sertifikat Hasil Tes Kemampuan Akademik (SHTKA).</li>
-            <li>Simbol (-) menunjukkan peserta tidak mengikuti pelaksanaan TKA pada mata pelajaran tersebut.</li>
-            <li>Simbol (--) menunjukkan peserta berhasil login tetapi tidak mengerjakan soal.</li>
+            <li>
+              Hasil TKA yang ditampilkan bukan Sertifikat Hasil Tes Kemampuan Akademik (SHTKA).
+            </li>
+            <li>
+              Simbol (-) menunjukkan peserta tidak mengikuti pelaksanaan TKA pada mata pelajaran
+              tersebut.
+            </li>
+            <li>
+              Simbol (--) menunjukkan peserta berhasil login tetapi tidak mengerjakan soal.
+            </li>
           </ul>
         </section>
       </main>

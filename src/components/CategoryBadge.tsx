@@ -11,7 +11,7 @@ export function CategoryBadge({ kategori, label, size = "sm" }: CategoryBadgePro
   const text = label ?? kategori;
 
   const styles: Record<string, string> = {
-    istimewa: "bg-[#f4f4f5] text-[#111111] border-white/90 font-bold",
+    istimewa: "bg-[#f5f7fa] text-[#07080b] border-white/90 font-bold",
     baik: "bg-[#16a34a]/20 text-[#86efac] border-[#22c55e]/40 font-semibold",
     memadai: "bg-[#eab308]/20 text-[#fde047] border-[#facc15]/40 font-semibold",
     kurang: "bg-[#2b1d1d] text-[#fca5a5] border-[#5c2b2b] font-semibold",
@@ -22,7 +22,7 @@ export function CategoryBadge({ kategori, label, size = "sm" }: CategoryBadgePro
   return (
     <span
       className={`inline-flex items-center rounded-full border whitespace-nowrap ${sizeClass} ${
-        styles[key] ?? "bg-[#262626] text-[#d4d4d8] border-[#2c2c2c]"
+        styles[key] ?? "bg-[#151922] text-[#d4d4d8] border-[rgba(255,255,255,0.1)]"
       }`}
     >
       {text}

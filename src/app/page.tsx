@@ -2,7 +2,6 @@
 
 import { useEffect, useState } from "react";
 import { BarChart3, Home, Info, Trophy, Users } from "lucide-react";
-import { STUDENTS } from "@/lib/tka";
 import { HomeView } from "@/components/HomeView";
 import { LeaderboardView } from "@/components/LeaderboardView";
 import { StatsView } from "@/components/StatsView";
@@ -56,11 +55,10 @@ export default function HomePage() {
         }`}
       >
         <div className="max-w-[1340px] mx-auto px-4 h-14 flex items-center justify-center md:justify-between gap-4">
-          <div className="flex items-baseline gap-2.5">
+          <div className="flex items-center">
             <h1 className="text-base font-bold text-[#f4f4f5] tracking-tight">
               Setrum Labs
             </h1>
-            <span className="text-xs text-[#a1a1aa] tabular-nums">{STUDENTS.length} murid</span>
           </div>
 
           {/* Desktop Navigation (Home leftmost) */}

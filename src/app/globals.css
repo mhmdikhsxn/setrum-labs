@@ -148,6 +148,40 @@
   animation: listFadeIn 0.45s ease-out both;
 }
 
+@keyframes iconPop {
+  0% {
+    transform: scale(1) translateY(0) rotate(0deg);
+  }
+  35% {
+    transform: scale(1.25) translateY(-3px) rotate(-8deg);
+  }
+  70% {
+    transform: scale(1.05) translateY(-1px) rotate(4deg);
+  }
+  100% {
+    transform: scale(1.1) translateY(-1px) rotate(0deg);
+  }
+}
+
+@keyframes tabEnter {
+  0% {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-icon-pop {
+  animation: iconPop 0.38s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.animate-tab-enter {
+  animation: tabEnter 0.25s ease-out both;
+}
+
 .animate-spin-rays {
   animation: spinRays 26s linear infinite;
 }

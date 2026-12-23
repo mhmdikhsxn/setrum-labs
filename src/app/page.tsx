@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { BarChart3, Home, Info, Trophy, Users } from "lucide-react";
 import { STUDENTS } from "@/lib/tka";
 import { HomeView } from "@/components/HomeView";
@@ -21,6 +21,10 @@ const TABS: { id: AppTab; label: string; mobileLabel: string; icon: typeof Troph
 
 export default function HomePage() {
   const [activeTab, setActiveTab] = useState<AppTab>("home");
+
+  useEffect(() => {
+    window.scrollTo({ top: 0, left: 0, behavior: "instant" });
+  }, [activeTab]);
   const activeIndex = Math.max(
     0,
     TABS.findIndex((t) => t.id === activeTab)

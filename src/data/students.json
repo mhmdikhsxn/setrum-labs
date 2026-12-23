@@ -1,0 +1,1367 @@
+[
+  {
+    "nama": "ADELIA SUCI PRAMADHITA",
+    "nisn": "0082806096",
+    "tgl_lahir": "26 September 2008",
+    "status": "OK",
+    "avg": 599.97,
+    "items": [
+      {
+        "no": "1",
+        "mapel": "Bahasa Indonesia",
+        "nilai": 526.13,
+        "kategori": "Memadai"
+      },
+      {
+        "no": "2",
+        "mapel": "Bahasa Inggris",
+        "nilai": 561.24,
+        "kategori": "Memadai"
+      },
+      {
+        "no": "3",
+        "mapel": "Matematika",
+        "nilai": 669.04,
+        "kategori": "Baik"
+      },
+      {
+        "no": "4",
+        "mapel": "Bahasa Indonesia Tingkat Lanjut",
+        "nilai": 622.35,
+        "kategori": "Baik"
+      },
+      {
+        "no": "5",
+        "mapel": "Sosiologi",
+        "nilai": 621.09,
+        "kategori": "Baik"
+      }
+    ]
+  },
+  {
+    "nama": "ADNAN ALMA'RUF",
+    "nisn": "0089821690",
+    "tgl_lahir": "23 September 2008",
+    "status": "OK",
+    "avg": 556.14,
+    "items": [
+      {
+        "no": "1",
+        "mapel": "Bahasa Indonesia",
+        "nilai": 510.53,
+        "kategori": "Memadai"
+      },
+      {
+        "no": "2",
+        "mapel": "Bahasa Inggris",
+        "nilai": 561.29,
+        "kategori": "Memadai"
+      },
+      {
+        "no": "3",
+        "mapel": "Matematika",
+        "nilai": 546.42,
+        "kategori": "Memadai"
+      },
+      {
+        "no": "4",
+        "mapel": "Bahasa Indonesia Tingkat Lanjut",
+        "nilai": 609.58,
+        "kategori": "Baik"
+      },
+      {
+        "no": "5",
+        "mapel": "Sosiologi",
+        "nilai": 552.88,
+        "kategori": "Memadai"
+      }
+    ]
+  },
+  {
+    "nama": "AFRAN ABDUL LATHIF",
+    "nisn": "0099114575",
+    "tgl_lahir": "26 Januari 2009",
+    "status": "OK",
+    "avg": 623.59,
+    "items": [
+      {
+        "no": "1",
+        "mapel": "Bahasa Indonesia",
+        "nilai": 617.32,
+        "kategori": "Baik"
+      },
+      {
+        "no": "2",
+        "mapel": "Bahasa Inggris",
+        "nilai": 606.28,
+        "kategori": "Baik"
+      },
+      {
+        "no": "3",
+        "mapel": "Matematika",
+        "nilai": 622.32,
+        "kategori": "Baik"
+      },
+      {
+        "no": "4",
+        "mapel": "Bahasa Indonesia Tingkat Lanjut",
+        "nilai": 641.55,
+        "kategori": "Baik"
+      },
+      {
+        "no": "5",
+        "mapel": "Teknik Elektronika",
+        "nilai": 630.46,
+        "kategori": "Baik"
+      }
+    ]
+  },
+  {
+    "nama": "AHMAD YUSUF HANAFI",
+    "nisn": "0098878366",
+    "tgl_lahir": "6 Januari 2009",
+    "status": "OK",
+    "avg": 558.28,
+    "items": [
+      {
+        "no": "1",
+        "mapel": "Bahasa Indonesia",
+        "nilai": 607.73,
+        "kategori": "Baik"
+      },
+      {
+        "no": "2",
+        "mapel": "Bahasa Inggris",
+        "nilai": 589.78,
+        "kategori": "Memadai"
+      },
+      {
+        "no": "3",
+        "mapel": "Matematika",
+        "nilai": 498.67,
+        "kategori": "Memadai"
+      },
+      {
+        "no": "4",
+        "mapel": "Sejarah",
+        "nilai": 630.89,
+        "kategori": "Baik"
+      },
+      {
+        "no": "5",
+        "mapel": "Teknik Elektronika",
+        "nilai": 464.33,
+        "kategori": "Memadai"
+      }
+    ]
+  },
+  {
+    "nama": "ALBERT VALIEANT MUHAMMAD",
+    "nisn": "0086575267",
+    "tgl_lahir": "20 November 2008",
+    "status": "OK",
+    "avg": 586.28,
+    "items": [
+      {
+        "no": "1",
+        "mapel": "Bahasa Indonesia",
+        "nilai": 561.12,
+        "kategori": "Memadai"
+      },
+      {
+        "no": "2",
+        "mapel": "Bahasa Inggris",
+        "nilai": 649.27,
+        "kategori": "Baik"
+      },
+      {
+        "no": "3",
+        "mapel": "Matematika",
+        "nilai": 600.81,
+        "kategori": "Baik"
+      },
+      {
+        "no": "4",
+        "mapel": "Bahasa Indonesia Tingkat Lanjut",
+        "nilai": 583.66,
+        "kategori": "Memadai"
+      },
+      {
+        "no": "5",
+        "mapel": "Pendidikan Pancasila dan Kewarganegaraan",
+        "nilai": 536.54,
+        "kategori": "Memadai"
+      }
+    ]
+  },
+  {
+    "nama": "ALDY ARDIANSYAH",
+    "nisn": "0091237645",
+    "tgl_lahir": "28 Januari 2009",
+    "status": "OK",
+    "avg": 637.97,
+    "items": [
+      {
+        "no": "1",
+        "mapel": "Bahasa Indonesia",
+        "nilai": 637.77,
+        "kategori": "Baik"
+      },
+      {
+        "no": "2",
+        "mapel": "Bahasa Inggris",
+        "nilai": 761.34,
+        "kategori": "Istimewa"
+      },
+      {
+        "no": "3",
+        "mapel": "Matematika",
+        "nilai": 530.25,
+        "kategori": "Memadai"
+      },
+      {
+        "no": "4",
+        "mapel": "Bahasa Indonesia Tingkat Lanjut",
+        "nilai": 636.5,
+        "kategori": "Baik"
+      },
+      {
+        "no": "5",
+        "mapel": "Bahasa Inggris Tingkat Lanjut",
+        "nilai": 623.97,
+        "kategori": "Baik"
+      }
+    ]
+  },
+  {
+    "nama": "ANDHIKA EDHI WIBOWO",
+    "nisn": "0093864161",
+    "tgl_lahir": "28 April 2009",
+    "status": "OK",
+    "avg": 455.17,
+    "items": [
+      {
+        "no": "1",
+        "mapel": "Bahasa Indonesia",
+        "nilai": 443.77,
+        "kategori": "Memadai"
+      },
+      {
+        "no": "2",
+        "mapel": "Bahasa Inggris",
+        "nilai": 464.11,
+        "kategori": "Memadai"
+      },
+      {
+        "no": "3",
+        "mapel": "Matematika",
+        "nilai": 464.09,
+        "kategori": "Memadai"
+      },
+      {
+        "no": "4",
+        "mapel": "Bahasa Indonesia Tingkat Lanjut",
+        "nilai": 485.57,
+        "kategori": "Memadai"
+      },
+      {
+        "no": "5",
+        "mapel": "Sosiologi",
+        "nilai": 418.29,
+        "kategori": "Memadai"
+      }
+    ]
+  },
+  {
+    "nama": "Ardan Anfar Fauzi Bowo",
+    "nisn": "0086944743",
+    "tgl_lahir": "16 Oktober 2008",
+    "status": "OK",
+    "avg": 591.86,
+    "items": [
+      {
+        "no": "1",
+        "mapel": "Bahasa Indonesia",
+        "nilai": 598.4,
+        "kategori": "Memadai"
+      },
+      {
+        "no": "2",
+        "mapel": "Bahasa Inggris",
+        "nilai": 622.46,
+        "kategori": "Baik"
+      },
+      {
+        "no": "3",
+        "mapel": "Matematika",
+        "nilai": 586.23,
+        "kategori": "Memadai"
+      },
+      {
+        "no": "4",
+        "mapel": "Sosiologi",
+        "nilai": 562.86,
+        "kategori": "Memadai"
+      },
+      {
+        "no": "5",
+        "mapel": "Teknik Elektronika",
+        "nilai": 589.35,
+        "kategori": "Memadai"
+      }
+    ]
+  },
+  {
+    "nama": "Arya Guntur Sukma Jati",
+    "nisn": "0092667950",
+    "tgl_lahir": "17 Juni 2009",
+    "status": "OK",
+    "avg": 556.48,
+    "items": [
+      {
+        "no": "1",
+        "mapel": "Bahasa Indonesia",
+        "nilai": 511.24,
+        "kategori": "Memadai"
+      },
+      {
+        "no": "2",
+        "mapel": "Bahasa Inggris",
+        "nilai": 563.24,
+        "kategori": "Memadai"
+      },
+      {
+        "no": "3",
+        "mapel": "Matematika",
+        "nilai": 595.9,
+        "kategori": "Memadai"
+      },
+      {
+        "no": "4",
+        "mapel": "Sosiologi",
+        "nilai": 584.05,
+        "kategori": "Memadai"
+      },
+      {
+        "no": "5",
+        "mapel": "Pendidikan Pancasila dan Kewarganegaraan",
+        "nilai": 527.97,
+        "kategori": "Memadai"
+      }
+    ]
+  },
+  {
+    "nama": "DESTIAN PRAMUDYA",
+    "nisn": "0081617684",
+    "tgl_lahir": "19 Desember 2008",
+    "status": "OK",
+    "avg": 518.1,
+    "items": [
+      {
+        "no": "1",
+        "mapel": "Bahasa Indonesia",
+        "nilai": 550.93,
+        "kategori": "Memadai"
+      },
+      {
+        "no": "2",
+        "mapel": "Bahasa Inggris",
+        "nilai": 561.99,
+        "kategori": "Memadai"
+      },
+      {
+        "no": "3",
+        "mapel": "Matematika",
+        "nilai": 457.85,
+        "kategori": "Memadai"
+      },
+      {
+        "no": "4",
+        "mapel": "Projek Kreatif dan Kewirausahaan",
+        "nilai": 626.5,
+        "kategori": "Baik"
+      },
+      {
+        "no": "5",
+        "mapel": "Teknik Elektronika",
+        "nilai": 393.24,
+        "kategori": "Kurang"
+      }
+    ]
+  },
+  {
+    "nama": "FAIRUS DAVA ALAUDDIN",
+    "nisn": "0081986357",
+    "tgl_lahir": "12 Oktober 2008",
+    "status": "OK",
+    "avg": 632.71,
+    "items": [
+      {
+        "no": "1",
+        "mapel": "Bahasa Indonesia",
+        "nilai": 670.45,
+        "kategori": "Baik"
+      },
+      {
+        "no": "2",
+        "mapel": "Bahasa Inggris",
+        "nilai": 730.4,
+        "kategori": "Istimewa"
+      },
+      {
+        "no": "3",
+        "mapel": "Matematika",
+        "nilai": 661.23,
+        "kategori": "Baik"
+      },
+      {
+        "no": "4",
+        "mapel": "Matematika Tingkat Lanjut",
+        "nilai": 482.52,
+        "kategori": "Memadai"
+      },
+      {
+        "no": "5",
+        "mapel": "Teknik Elektronika",
+        "nilai": 618.93,
+        "kategori": "Baik"
+      }
+    ]
+  },
+  {
+    "nama": "FUAD SAIFUDDIN",
+    "nisn": "0082534375",
+    "tgl_lahir": "16 September 2008",
+    "status": "OK",
+    "avg": 644.65,
+    "items": [
+      {
+        "no": "1",
+        "mapel": "Bahasa Indonesia",
+        "nilai": 656.14,
+        "kategori": "Baik"
+      },
+      {
+        "no": "2",
+        "mapel": "Bahasa Inggris",
+        "nilai": 682.81,
+        "kategori": "Baik"
+      },
+      {
+        "no": "3",
+        "mapel": "Matematika",
+        "nilai": 512.95,
+        "kategori": "Memadai"
+      },
+      {
+        "no": "4",
+        "mapel": "Bahasa Indonesia Tingkat Lanjut",
+        "nilai": 751.54,
+        "kategori": "Istimewa"
+      },
+      {
+        "no": "5",
+        "mapel": "Teknik Elektronika",
+        "nilai": 619.79,
+        "kategori": "Baik"
+      }
+    ]
+  },
+  {
+    "nama": "GALIH TRI PRASETYO",
+    "nisn": "0093860516",
+    "tgl_lahir": "13 Januari 2009",
+    "status": "OK",
+    "avg": 567.48,
+    "items": [
+      {
+        "no": "1",
+        "mapel": "Bahasa Indonesia",
+        "nilai": 471.42,
+        "kategori": "Memadai"
+      },
+      {
+        "no": "2",
+        "mapel": "Bahasa Inggris",
+        "nilai": 548.42,
+        "kategori": "Memadai"
+      },
+      {
+        "no": "3",
+        "mapel": "Matematika",
+        "nilai": 559.07,
+        "kategori": "Memadai"
+      },
+      {
+        "no": "4",
+        "mapel": "Pendidikan Pancasila dan Kewarganegaraan",
+        "nilai": 545.09,
+        "kategori": "Memadai"
+      },
+      {
+        "no": "5",
+        "mapel": "Teknik Elektronika",
+        "nilai": 713.39,
+        "kategori": "Baik"
+      }
+    ]
+  },
+  {
+    "nama": "HABIIB RIDHWAAN AZIIZ PRATAMA",
+    "nisn": "0087769386",
+    "tgl_lahir": "15 Oktober 2008",
+    "status": "OK",
+    "avg": 548.07,
+    "items": [
+      {
+        "no": "1",
+        "mapel": "Bahasa Indonesia",
+        "nilai": 507.47,
+        "kategori": "Memadai"
+      },
+      {
+        "no": "2",
+        "mapel": "Bahasa Inggris",
+        "nilai": 569.85,
+        "kategori": "Memadai"
+      },
+      {
+        "no": "3",
+        "mapel": "Matematika",
+        "nilai": 603.68,
+        "kategori": "Baik"
+      },
+      {
+        "no": "4",
+        "mapel": "Bahasa Indonesia Tingkat Lanjut",
+        "nilai": 615.14,
+        "kategori": "Baik"
+      },
+      {
+        "no": "5",
+        "mapel": "Sejarah",
+        "nilai": 444.19,
+        "kategori": "Memadai"
+      }
+    ]
+  },
+  {
+    "nama": "HUDAN SYAIKHUL MAHMUDIN",
+    "nisn": "0086357855",
+    "tgl_lahir": "21 Oktober 2008",
+    "status": "OK",
+    "avg": 579.53,
+    "items": [
+      {
+        "no": "1",
+        "mapel": "Bahasa Indonesia",
+        "nilai": 581.24,
+        "kategori": "Memadai"
+      },
+      {
+        "no": "2",
+        "mapel": "Bahasa Inggris",
+        "nilai": 557.21,
+        "kategori": "Memadai"
+      },
+      {
+        "no": "3",
+        "mapel": "Matematika",
+        "nilai": 558.16,
+        "kategori": "Memadai"
+      },
+      {
+        "no": "4",
+        "mapel": "Geografi",
+        "nilai": 599.16,
+        "kategori": "Memadai"
+      },
+      {
+        "no": "5",
+        "mapel": "Teknik Elektronika",
+        "nilai": 601.89,
+        "kategori": "Baik"
+      }
+    ]
+  },
+  {
+    "nama": "KAYIZ KANZA ALIMA",
+    "nisn": "0089416288",
+    "tgl_lahir": "11 November 2008",
+    "status": "OK",
+    "avg": 570.81,
+    "items": [
+      {
+        "no": "1",
+        "mapel": "Bahasa Indonesia",
+        "nilai": 574.93,
+        "kategori": "Memadai"
+      },
+      {
+        "no": "2",
+        "mapel": "Bahasa Inggris",
+        "nilai": 597.17,
+        "kategori": "Memadai"
+      },
+      {
+        "no": "3",
+        "mapel": "Matematika",
+        "nilai": 588.48,
+        "kategori": "Memadai"
+      },
+      {
+        "no": "4",
+        "mapel": "Geografi",
+        "nilai": 652.09,
+        "kategori": "Baik"
+      },
+      {
+        "no": "5",
+        "mapel": "Teknik Elektronika",
+        "nilai": 441.38,
+        "kategori": "Memadai"
+      }
+    ]
+  },
+  {
+    "nama": "Kiara Putri Maharani",
+    "nisn": "0096658970",
+    "tgl_lahir": "31 Januari 2009",
+    "status": "OK",
+    "avg": 595.92,
+    "items": [
+      {
+        "no": "1",
+        "mapel": "Bahasa Indonesia",
+        "nilai": 583.13,
+        "kategori": "Memadai"
+      },
+      {
+        "no": "2",
+        "mapel": "Bahasa Inggris",
+        "nilai": 555.46,
+        "kategori": "Memadai"
+      },
+      {
+        "no": "3",
+        "mapel": "Matematika",
+        "nilai": 606.88,
+        "kategori": "Baik"
+      },
+      {
+        "no": "4",
+        "mapel": "Bahasa Indonesia Tingkat Lanjut",
+        "nilai": 660.47,
+        "kategori": "Baik"
+      },
+      {
+        "no": "5",
+        "mapel": "Geografi",
+        "nilai": 573.64,
+        "kategori": "Memadai"
+      }
+    ]
+  },
+  {
+    "nama": "Kusuma Dewangga",
+    "nisn": "0081637959",
+    "tgl_lahir": "17 Agustus 2008",
+    "status": "OK",
+    "avg": 618.96,
+    "items": [
+      {
+        "no": "1",
+        "mapel": "Bahasa Indonesia",
+        "nilai": 589.09,
+        "kategori": "Memadai"
+      },
+      {
+        "no": "2",
+        "mapel": "Bahasa Inggris",
+        "nilai": 635.31,
+        "kategori": "Baik"
+      },
+      {
+        "no": "3",
+        "mapel": "Matematika",
+        "nilai": 653.13,
+        "kategori": "Baik"
+      },
+      {
+        "no": "4",
+        "mapel": "Sosiologi",
+        "nilai": 607.24,
+        "kategori": "Baik"
+      },
+      {
+        "no": "5",
+        "mapel": "Teknik Elektronika",
+        "nilai": 610.05,
+        "kategori": "Baik"
+      }
+    ]
+  },
+  {
+    "nama": "Mahdaniah Ar Rohmah",
+    "nisn": "0089477556",
+    "tgl_lahir": "31 Oktober 2008",
+    "status": "OK",
+    "avg": 597.88,
+    "items": [
+      {
+        "no": "1",
+        "mapel": "Bahasa Indonesia",
+        "nilai": 641.69,
+        "kategori": "Baik"
+      },
+      {
+        "no": "2",
+        "mapel": "Bahasa Inggris",
+        "nilai": 666.85,
+        "kategori": "Baik"
+      },
+      {
+        "no": "3",
+        "mapel": "Matematika",
+        "nilai": 616.49,
+        "kategori": "Baik"
+      },
+      {
+        "no": "4",
+        "mapel": "Matematika Tingkat Lanjut",
+        "nilai": 517.72,
+        "kategori": "Memadai"
+      },
+      {
+        "no": "5",
+        "mapel": "Teknik Elektronika",
+        "nilai": 546.63,
+        "kategori": "Memadai"
+      }
+    ]
+  },
+  {
+    "nama": "Mifthaqul Azka Syauqi Bima",
+    "nisn": "0099920046",
+    "tgl_lahir": "20 April 2009",
+    "status": "OK",
+    "avg": 634.7,
+    "items": [
+      {
+        "no": "1",
+        "mapel": "Bahasa Indonesia",
+        "nilai": 640.62,
+        "kategori": "Baik"
+      },
+      {
+        "no": "2",
+        "mapel": "Bahasa Inggris",
+        "nilai": 707.34,
+        "kategori": "Baik"
+      },
+      {
+        "no": "3",
+        "mapel": "Matematika",
+        "nilai": 591.64,
+        "kategori": "Memadai"
+      },
+      {
+        "no": "4",
+        "mapel": "Sosiologi",
+        "nilai": 589.28,
+        "kategori": "Memadai"
+      },
+      {
+        "no": "5",
+        "mapel": "Teknik Elektronika",
+        "nilai": 644.61,
+        "kategori": "Baik"
+      }
+    ]
+  },
+  {
+    "nama": "MUHAMMAD FATIR RAMADHANI",
+    "nisn": "0082665819",
+    "tgl_lahir": "28 September 2008",
+    "status": "OK",
+    "avg": 552.07,
+    "items": [
+      {
+        "no": "1",
+        "mapel": "Bahasa Indonesia",
+        "nilai": 517.35,
+        "kategori": "Memadai"
+      },
+      {
+        "no": "2",
+        "mapel": "Bahasa Inggris",
+        "nilai": 661.05,
+        "kategori": "Baik"
+      },
+      {
+        "no": "3",
+        "mapel": "Matematika",
+        "nilai": 530.39,
+        "kategori": "Memadai"
+      },
+      {
+        "no": "4",
+        "mapel": "Ekonomi",
+        "nilai": 539.7,
+        "kategori": "Memadai"
+      },
+      {
+        "no": "5",
+        "mapel": "Teknik Elektronika",
+        "nilai": 511.87,
+        "kategori": "Memadai"
+      }
+    ]
+  },
+  {
+    "nama": "MUHAMMAD IKHSAN",
+    "nisn": "0083784592",
+    "tgl_lahir": "29 Oktober 2008",
+    "status": "OK",
+    "avg": 646.05,
+    "items": [
+      {
+        "no": "1",
+        "mapel": "Bahasa Indonesia",
+        "nilai": 548.02,
+        "kategori": "Memadai"
+      },
+      {
+        "no": "2",
+        "mapel": "Bahasa Inggris",
+        "nilai": 706.01,
+        "kategori": "Baik"
+      },
+      {
+        "no": "3",
+        "mapel": "Matematika",
+        "nilai": 593.51,
+        "kategori": "Memadai"
+      },
+      {
+        "no": "4",
+        "mapel": "Matematika Tingkat Lanjut",
+        "nilai": 747.52,
+        "kategori": "Istimewa"
+      },
+      {
+        "no": "5",
+        "mapel": "Bahasa Inggris Tingkat Lanjut",
+        "nilai": 635.2,
+        "kategori": "Baik"
+      }
+    ]
+  },
+  {
+    "nama": "NOVEAN YOGA SAPUTRA",
+    "nisn": "0085686214",
+    "tgl_lahir": "26 November 2008",
+    "status": "OK",
+    "avg": 555.97,
+    "items": [
+      {
+        "no": "1",
+        "mapel": "Bahasa Indonesia",
+        "nilai": 607.69,
+        "kategori": "Baik"
+      },
+      {
+        "no": "2",
+        "mapel": "Bahasa Inggris",
+        "nilai": 639.68,
+        "kategori": "Baik"
+      },
+      {
+        "no": "3",
+        "mapel": "Matematika",
+        "nilai": 543.46,
+        "kategori": "Memadai"
+      },
+      {
+        "no": "4",
+        "mapel": "Sosiologi",
+        "nilai": 483.23,
+        "kategori": "Memadai"
+      },
+      {
+        "no": "5",
+        "mapel": "Teknik Elektronika",
+        "nilai": 505.78,
+        "kategori": "Memadai"
+      }
+    ]
+  },
+  {
+    "nama": "NUR DYAH AYU MAHARANI",
+    "nisn": "0088100557",
+    "tgl_lahir": "1 Juli 2008",
+    "status": "OK",
+    "avg": 550.15,
+    "items": [
+      {
+        "no": "1",
+        "mapel": "Bahasa Indonesia",
+        "nilai": 588.34,
+        "kategori": "Memadai"
+      },
+      {
+        "no": "2",
+        "mapel": "Bahasa Inggris",
+        "nilai": 558.21,
+        "kategori": "Memadai"
+      },
+      {
+        "no": "3",
+        "mapel": "Matematika",
+        "nilai": 509.58,
+        "kategori": "Memadai"
+      },
+      {
+        "no": "4",
+        "mapel": "Sejarah",
+        "nilai": 621.31,
+        "kategori": "Baik"
+      },
+      {
+        "no": "5",
+        "mapel": "Teknik Elektronika",
+        "nilai": 473.33,
+        "kategori": "Memadai"
+      }
+    ]
+  },
+  {
+    "nama": "RASTI OKTAVIANI",
+    "nisn": "0087771535",
+    "tgl_lahir": "24 Oktober 2008",
+    "status": "OK",
+    "avg": 608.43,
+    "items": [
+      {
+        "no": "1",
+        "mapel": "Bahasa Indonesia",
+        "nilai": 582.58,
+        "kategori": "Memadai"
+      },
+      {
+        "no": "2",
+        "mapel": "Bahasa Inggris",
+        "nilai": 565.8,
+        "kategori": "Memadai"
+      },
+      {
+        "no": "3",
+        "mapel": "Matematika",
+        "nilai": 614.17,
+        "kategori": "Baik"
+      },
+      {
+        "no": "4",
+        "mapel": "Bahasa Indonesia Tingkat Lanjut",
+        "nilai": 709.04,
+        "kategori": "Baik"
+      },
+      {
+        "no": "5",
+        "mapel": "Sosiologi",
+        "nilai": 570.55,
+        "kategori": "Memadai"
+      }
+    ]
+  },
+  {
+    "nama": "REYHAN RIZKI ALBARKAH",
+    "nisn": "0099402029",
+    "tgl_lahir": "26 Mei 2009",
+    "status": "OK",
+    "avg": 667.18,
+    "items": [
+      {
+        "no": "1",
+        "mapel": "Bahasa Indonesia",
+        "nilai": 635.15,
+        "kategori": "Baik"
+      },
+      {
+        "no": "2",
+        "mapel": "Bahasa Inggris",
+        "nilai": 800,
+        "kategori": "Istimewa"
+      },
+      {
+        "no": "3",
+        "mapel": "Matematika",
+        "nilai": 527.19,
+        "kategori": "Memadai"
+      },
+      {
+        "no": "4",
+        "mapel": "Bahasa Inggris Tingkat Lanjut",
+        "nilai": 727.8,
+        "kategori": "Istimewa"
+      },
+      {
+        "no": "5",
+        "mapel": "Teknik Elektronika",
+        "nilai": 645.75,
+        "kategori": "Baik"
+      }
+    ]
+  },
+  {
+    "nama": "RIDHO ABDUL MUKHLIS",
+    "nisn": "0089828340",
+    "tgl_lahir": "17 November 2008",
+    "status": "OK",
+    "avg": 614.38,
+    "items": [
+      {
+        "no": "1",
+        "mapel": "Bahasa Indonesia",
+        "nilai": 572.67,
+        "kategori": "Memadai"
+      },
+      {
+        "no": "2",
+        "mapel": "Bahasa Inggris",
+        "nilai": 662.53,
+        "kategori": "Baik"
+      },
+      {
+        "no": "3",
+        "mapel": "Matematika",
+        "nilai": 618.12,
+        "kategori": "Baik"
+      },
+      {
+        "no": "4",
+        "mapel": "Projek Kreatif dan Kewirausahaan",
+        "nilai": 633.56,
+        "kategori": "Baik"
+      },
+      {
+        "no": "5",
+        "mapel": "Pendidikan Pancasila dan Kewarganegaraan",
+        "nilai": 585.02,
+        "kategori": "Memadai"
+      }
+    ]
+  },
+  {
+    "nama": "Ridho Ramadhan",
+    "nisn": "0086526925",
+    "tgl_lahir": "27 September 2008",
+    "status": "OK",
+    "avg": 601.7,
+    "items": [
+      {
+        "no": "1",
+        "mapel": "Bahasa Indonesia",
+        "nilai": 641.05,
+        "kategori": "Baik"
+      },
+      {
+        "no": "2",
+        "mapel": "Bahasa Inggris",
+        "nilai": 627,
+        "kategori": "Baik"
+      },
+      {
+        "no": "3",
+        "mapel": "Matematika",
+        "nilai": 660.37,
+        "kategori": "Baik"
+      },
+      {
+        "no": "4",
+        "mapel": "Sosiologi",
+        "nilai": 574.21,
+        "kategori": "Memadai"
+      },
+      {
+        "no": "5",
+        "mapel": "Teknik Elektronika",
+        "nilai": 505.87,
+        "kategori": "Memadai"
+      }
+    ]
+  },
+  {
+    "nama": "RIDWAN ARIF MAULANA",
+    "nisn": "0085686215",
+    "tgl_lahir": "19 November 2008",
+    "status": "OK",
+    "avg": 590.9,
+    "items": [
+      {
+        "no": "1",
+        "mapel": "Bahasa Indonesia",
+        "nilai": 586.25,
+        "kategori": "Memadai"
+      },
+      {
+        "no": "2",
+        "mapel": "Bahasa Inggris",
+        "nilai": 651.23,
+        "kategori": "Baik"
+      },
+      {
+        "no": "3",
+        "mapel": "Matematika",
+        "nilai": 576.97,
+        "kategori": "Memadai"
+      },
+      {
+        "no": "4",
+        "mapel": "Bahasa Indonesia Tingkat Lanjut",
+        "nilai": 634.36,
+        "kategori": "Baik"
+      },
+      {
+        "no": "5",
+        "mapel": "Sejarah",
+        "nilai": 505.69,
+        "kategori": "Memadai"
+      }
+    ]
+  },
+  {
+    "nama": "Rozaq Wicaksono",
+    "nisn": "0082610150",
+    "tgl_lahir": "18 September 2008",
+    "status": "OK",
+    "avg": 573.86,
+    "items": [
+      {
+        "no": "1",
+        "mapel": "Bahasa Indonesia",
+        "nilai": 548.41,
+        "kategori": "Memadai"
+      },
+      {
+        "no": "2",
+        "mapel": "Bahasa Inggris",
+        "nilai": 667.26,
+        "kategori": "Baik"
+      },
+      {
+        "no": "3",
+        "mapel": "Matematika",
+        "nilai": 478.5,
+        "kategori": "Memadai"
+      },
+      {
+        "no": "4",
+        "mapel": "Bahasa Indonesia Tingkat Lanjut",
+        "nilai": 646.19,
+        "kategori": "Baik"
+      },
+      {
+        "no": "5",
+        "mapel": "Teknik Elektronika",
+        "nilai": 528.94,
+        "kategori": "Memadai"
+      }
+    ]
+  },
+  {
+    "nama": "SALIK KHARISMA PRATAMA",
+    "nisn": "0083846260",
+    "tgl_lahir": "8 Oktober 2008",
+    "status": "OK",
+    "avg": 568.96,
+    "items": [
+      {
+        "no": "1",
+        "mapel": "Bahasa Indonesia",
+        "nilai": 536.05,
+        "kategori": "Memadai"
+      },
+      {
+        "no": "2",
+        "mapel": "Bahasa Inggris",
+        "nilai": 654.65,
+        "kategori": "Baik"
+      },
+      {
+        "no": "3",
+        "mapel": "Matematika",
+        "nilai": 502.71,
+        "kategori": "Memadai"
+      },
+      {
+        "no": "4",
+        "mapel": "Sosiologi",
+        "nilai": 537.1,
+        "kategori": "Memadai"
+      },
+      {
+        "no": "5",
+        "mapel": "Pendidikan Pancasila dan Kewarganegaraan",
+        "nilai": 614.29,
+        "kategori": "Baik"
+      }
+    ]
+  },
+  {
+    "nama": "SATRIA RAMADHANI",
+    "nisn": "0085686217",
+    "tgl_lahir": "20 September 2008",
+    "status": "OK",
+    "avg": 595.94,
+    "items": [
+      {
+        "no": "1",
+        "mapel": "Bahasa Indonesia",
+        "nilai": 599.39,
+        "kategori": "Memadai"
+      },
+      {
+        "no": "2",
+        "mapel": "Bahasa Inggris",
+        "nilai": 663.73,
+        "kategori": "Baik"
+      },
+      {
+        "no": "3",
+        "mapel": "Matematika",
+        "nilai": 543.86,
+        "kategori": "Memadai"
+      },
+      {
+        "no": "4",
+        "mapel": "Sosiologi",
+        "nilai": 691.06,
+        "kategori": "Baik"
+      },
+      {
+        "no": "5",
+        "mapel": "Teknik Elektronika",
+        "nilai": 481.67,
+        "kategori": "Memadai"
+      }
+    ]
+  },
+  {
+    "nama": "VANESA IDA ROYANI",
+    "nisn": "0088578493",
+    "tgl_lahir": "30 September 2008",
+    "status": "OK",
+    "avg": 584.14,
+    "items": [
+      {
+        "no": "1",
+        "mapel": "Bahasa Indonesia",
+        "nilai": 626.14,
+        "kategori": "Baik"
+      },
+      {
+        "no": "2",
+        "mapel": "Bahasa Inggris",
+        "nilai": 634.6,
+        "kategori": "Baik"
+      },
+      {
+        "no": "3",
+        "mapel": "Matematika",
+        "nilai": 476.62,
+        "kategori": "Memadai"
+      },
+      {
+        "no": "4",
+        "mapel": "Bahasa Indonesia Tingkat Lanjut",
+        "nilai": 630.01,
+        "kategori": "Baik"
+      },
+      {
+        "no": "5",
+        "mapel": "Geografi",
+        "nilai": 553.33,
+        "kategori": "Memadai"
+      }
+    ]
+  },
+  {
+    "nama": "VERA NUR CAHYANI",
+    "nisn": "0088996210",
+    "tgl_lahir": "21 September 2008",
+    "status": "OK",
+    "avg": 534.96,
+    "items": [
+      {
+        "no": "1",
+        "mapel": "Bahasa Indonesia",
+        "nilai": 435.98,
+        "kategori": "Memadai"
+      },
+      {
+        "no": "2",
+        "mapel": "Bahasa Inggris",
+        "nilai": 545.29,
+        "kategori": "Memadai"
+      },
+      {
+        "no": "3",
+        "mapel": "Matematika",
+        "nilai": 623.87,
+        "kategori": "Baik"
+      },
+      {
+        "no": "4",
+        "mapel": "Bahasa Indonesia Tingkat Lanjut",
+        "nilai": 618.81,
+        "kategori": "Baik"
+      },
+      {
+        "no": "5",
+        "mapel": "Pendidikan Pancasila dan Kewarganegaraan",
+        "nilai": 450.84,
+        "kategori": "Memadai"
+      }
+    ]
+  },
+  {
+    "nama": "YUSUF SUGIARTO",
+    "nisn": "0099124658",
+    "tgl_lahir": "14 Februari 2009",
+    "status": "OK",
+    "avg": 637.55,
+    "items": [
+      {
+        "no": "1",
+        "mapel": "Bahasa Indonesia",
+        "nilai": 702.29,
+        "kategori": "Baik"
+      },
+      {
+        "no": "2",
+        "mapel": "Bahasa Inggris",
+        "nilai": 644.1,
+        "kategori": "Baik"
+      },
+      {
+        "no": "3",
+        "mapel": "Matematika",
+        "nilai": 651.62,
+        "kategori": "Baik"
+      },
+      {
+        "no": "4",
+        "mapel": "Geografi",
+        "nilai": 699.08,
+        "kategori": "Baik"
+      },
+      {
+        "no": "5",
+        "mapel": "Teknik Elektronika",
+        "nilai": 490.66,
+        "kategori": "Memadai"
+      }
+    ]
+  }
+]

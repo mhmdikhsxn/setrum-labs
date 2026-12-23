@@ -22,6 +22,5 @@ next-env.d.ts
 .DS_Store
 Thumbs.db
 
-# Sensitive student data (do not push to GitHub)
-/src/data/students.json
+# Legacy single-file HTML (not used by Next.js)
 /index.html

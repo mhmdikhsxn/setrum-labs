@@ -21,14 +21,31 @@ const TABS: { id: AppTab; label: string; mobileLabel: string; icon: typeof Troph
 
 export default function HomePage() {
   const [activeTab, setActiveTab] = useState<AppTab>("home");
+  const [prevIndex, setPrevIndex] = useState(0);
+  const [isMoving, setIsMoving] = useState(false);
 
-  useEffect(() => {
-    window.scrollTo({ top: 0, left: 0, behavior: "instant" });
-  }, [activeTab]);
   const activeIndex = Math.max(
     0,
     TABS.findIndex((t) => t.id === activeTab)
   );
+  const movingRight = activeIndex >= prevIndex;
+
+  const handleTabChange = (nextTab: AppTab) => {
+    if (nextTab === activeTab) return;
+    setPrevIndex(activeIndex);
+    setActiveTab(nextTab);
+    setIsMoving(true);
+  };
+
+  useEffect(() => {
+    if (!isMoving) return;
+    const t = setTimeout(() => setIsMoving(false), 420);
+    return () => clearTimeout(t);
+  }, [isMoving]);
+
+  useEffect(() => {
+    window.scrollTo({ top: 0, left: 0, behavior: "instant" });
+  }, [activeTab]);
 
   return (
     <div className="min-h-screen flex flex-col bg-[#111111] pb-24 md:pb-8">
@@ -55,7 +72,7 @@ export default function HomePage() {
                 <button
                   key={tab.id}
                   type="button"
-                  onClick={() => setActiveTab(tab.id)}
+                  onClick={() => handleTabChange(tab.id)}
                   className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-semibold border transition-colors ${
                     isActive
                       ? "bg-[#262626] text-[#f4f4f5] border-[#3f3f46]"
@@ -79,10 +96,10 @@ export default function HomePage() {
       >
         <div key={activeTab} className="animate-tab-enter">
           {activeTab === "home" && (
-            <HomeView onNavigateTab={(t) => setActiveTab(t)} />
+            <HomeView onNavigateTab={(t) => handleTabChange(t)} />
           )}
           {activeTab === "leaderboard" && (
-            <LeaderboardView onNavigateTab={(t) => setActiveTab(t)} />
+            <LeaderboardView onNavigateTab={(t) => handleTabChange(t)} />
           )}
           {activeTab === "stats" && <StatsView />}
           {activeTab === "peserta" && <PesertaView />}
@@ -96,11 +113,19 @@ export default function HomePage() {
         aria-label="Navigasi utama"
       >
         <div className="relative grid grid-cols-5">
-          {/* Sliding Active Capsule */}
+          {/* Magnetic / Gooey Sliding Active Capsule */}
           <div
             aria-hidden="true"
-            className="pointer-events-none absolute inset-y-0 left-0 w-1/5 rounded-full bg-[#f4f4f5] shadow-sm transition-transform duration-300 ease-[cubic-bezier(0.22,1,0.36,1)]"
-            style={{ transform: `translateX(${activeIndex * 100}%)` }}
+            className={`pointer-events-none absolute inset-y-0 rounded-full bg-[#f4f4f5] shadow-sm ${
+              isMoving ? "scale-y-[0.88]" : "scale-y-100"
+            }`}
+            style={{
+              left: `${activeIndex * 20}%`,
+              right: `${(TABS.length - 1 - activeIndex) * 20}%`,
+              transition: movingRight
+                ? "right 280ms cubic-bezier(0.22, 1, 0.36, 1), left 460ms cubic-bezier(0.34, 1.35, 0.64, 1) 75ms, transform 240ms ease"
+                : "left 280ms cubic-bezier(0.22, 1, 0.36, 1), right 460ms cubic-bezier(0.34, 1.35, 0.64, 1) 75ms, transform 240ms ease",
+            }}
           />
 
           {TABS.map((tab) => {
@@ -110,7 +135,7 @@ export default function HomePage() {
               <button
                 key={tab.id}
                 type="button"
-                onClick={() => setActiveTab(tab.id)}
+                onClick={() => handleTabChange(tab.id)}
                 className={`relative z-10 flex flex-col items-center justify-center py-2 rounded-full text-[10px] font-semibold transition-colors duration-200 ${
                   isActive ? "text-[#111111]" : "text-[#a1a1aa] hover:text-[#f4f4f5]"
                 }`}

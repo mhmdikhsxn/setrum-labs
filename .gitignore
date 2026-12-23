@@ -23,5 +23,5 @@ next-env.d.ts
 Thumbs.db
 
 # Sensitive student data (do not push to GitHub)
-/src/data/
+/src/data/students.json
 /index.html

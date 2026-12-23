@@ -1,0 +1,38 @@
+[
+  {
+    "nama": "CONTOH PESERTA 1",
+    "nisn": "0000000001",
+    "tgl_lahir": "1 Januari 2009",
+    "status": "OK",
+    "avg": 650.0,
+    "items": [
+      { "no": "1", "mapel": "Bahasa Indonesia", "nilai": 650.0, "kategori": "Baik" },
+      { "no": "2", "mapel": "Bahasa Inggris", "nilai": 720.0, "kategori": "Istimewa" },
+      { "no": "3", "mapel": "Matematika", "nilai": 580.0, "kategori": "Memadai" }
+    ]
+  },
+  {
+    "nama": "CONTOH PESERTA 2",
+    "nisn": "0000000002",
+    "tgl_lahir": "2 Februari 2009",
+    "status": "OK",
+    "avg": 610.0,
+    "items": [
+      { "no": "1", "mapel": "Bahasa Indonesia", "nilai": 610.0, "kategori": "Baik" },
+      { "no": "2", "mapel": "Bahasa Inggris", "nilai": 630.0, "kategori": "Baik" },
+      { "no": "3", "mapel": "Matematika", "nilai": 590.0, "kategori": "Memadai" }
+    ]
+  },
+  {
+    "nama": "CONTOH PESERTA 3",
+    "nisn": "0000000003",
+    "tgl_lahir": "3 Maret 2009",
+    "status": "OK",
+    "avg": 570.0,
+    "items": [
+      { "no": "1", "mapel": "Bahasa Indonesia", "nilai": 570.0, "kategori": "Memadai" },
+      { "no": "2", "mapel": "Bahasa Inggris", "nilai": 580.0, "kategori": "Memadai" },
+      { "no": "3", "mapel": "Matematika", "nilai": 560.0, "kategori": "Memadai" }
+    ]
+  }
+]

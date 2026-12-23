@@ -1,0 +1,153 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    color-scheme: dark;
+  }
+
+  body {
+    background-color: #111111;
+    color: #f4f4f5;
+    font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+@keyframes podiumRise {
+  0% {
+    opacity: 0;
+    transform: translateY(28px) scaleY(0.92);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scaleY(1);
+  }
+}
+
+@keyframes ambientPulse {
+  0%, 100% {
+    opacity: 0.45;
+    transform: translateX(-50%) scale(1);
+  }
+  50% {
+    opacity: 0.75;
+    transform: translateX(-50%) scale(1.06);
+  }
+}
+
+@keyframes crownDance {
+  0%, 100% {
+    transform: translateY(0px) rotate(-6deg) scale(1);
+  }
+  25% {
+    transform: translateY(-4px) rotate(4deg) scale(1.06);
+  }
+  50% {
+    transform: translateY(-1px) rotate(-8deg) scale(1);
+  }
+  75% {
+    transform: translateY(-5px) rotate(6deg) scale(1.08);
+  }
+}
+
+@keyframes glitchShift {
+  0%, 82%, 100% {
+    transform: translate(0, 0);
+    opacity: 0;
+  }
+  84% {
+    transform: translate(-3px, 1px);
+    opacity: 0.75;
+  }
+  86% {
+    transform: translate(3px, -1px);
+    opacity: 0.6;
+  }
+  88% {
+    transform: translate(-2px, 0);
+    opacity: 0.8;
+  }
+  90% {
+    transform: translate(2px, 1px);
+    opacity: 0;
+  }
+}
+
+@keyframes glitchScanline {
+  0%, 78%, 100% {
+    clip-path: inset(0 0 100% 0);
+    transform: translateX(0);
+  }
+  80% {
+    clip-path: inset(18% 0 62% 0);
+    transform: translateX(-4px);
+  }
+  83% {
+    clip-path: inset(52% 0 28% 0);
+    transform: translateX(4px);
+  }
+  86% {
+    clip-path: inset(72% 0 10% 0);
+    transform: translateX(-3px);
+  }
+  89% {
+    clip-path: inset(0 0 100% 0);
+    transform: translateX(0);
+  }
+}
+
+@keyframes listFadeIn {
+  0% {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes spinRays {
+  0% {
+    transform: translate(-50%, -50%) rotate(0deg);
+  }
+  100% {
+    transform: translate(-50%, -50%) rotate(360deg);
+  }
+}
+
+.animate-podium-1 {
+  animation: podiumRise 0.65s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.animate-podium-2 {
+  animation: podiumRise 0.65s cubic-bezier(0.22, 1, 0.36, 1) 0.1s both;
+}
+
+.animate-podium-3 {
+  animation: podiumRise 0.65s cubic-bezier(0.22, 1, 0.36, 1) 0.18s both;
+}
+
+.animate-ambient-glow {
+  animation: ambientPulse 4.5s ease-in-out infinite;
+}
+
+.animate-crown-loop {
+  animation: crownDance 2.6s ease-in-out infinite;
+}
+
+.animate-glitch-shift {
+  animation: glitchShift 2.8s steps(2, end) infinite;
+}
+
+.animate-glitch-scan {
+  animation: glitchScanline 2.8s steps(2, end) infinite;
+}
+
+.animate-list-in {
+  animation: listFadeIn 0.45s ease-out both;
+}
+
+.animate-spin-rays {
+  animation: spinRays 26s linear infinite;
+}

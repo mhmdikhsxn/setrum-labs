@@ -79,7 +79,7 @@ export default function HomePage() {
                   key={tab.id}
                   type="button"
                   onClick={() => handleTabChange(tab.id)}
-                  className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-semibold border transition-colors ${
+                  className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-semibold border transition-colors ${
                     isActive
                       ? "bg-[#151922] text-[#f5f7fa] border-white/15"
                       : "bg-transparent text-[#9aa3b2] border-transparent hover:text-[#f5f7fa] hover:bg-[#1b1b1b]"
@@ -92,15 +92,7 @@ export default function HomePage() {
             })}
           </nav>
 
-          {/* Desktop CTA pill (konten.com-style) */}
-          <a
-            href="https://instagram.com/mhmdikhsxn"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="hidden md:inline-flex items-center px-4 py-1.5 rounded-full border border-white/25 bg-white/5 text-[11px] font-bold uppercase tracking-[0.1em] text-[#f5f7fa] hover:bg-[#f5f7fa] hover:text-[#07080b] hover:border-[#f5f7fa] transition-colors"
-          >
-            @mhmdikhsxn
-          </a>
+        
         </div>
       </header>
 
@@ -123,21 +115,7 @@ export default function HomePage() {
         </div>
       </main>
 
-      {/* Desktop Footer (konten.com-style credit) */}
-      <footer className="hidden md:block border-t border-white/5">
-        <div className="max-w-[1180px] mx-auto px-4 py-6 flex items-center justify-between gap-3 text-xs text-[#9aa3b2]">
-          <span>Setrum Labs &bull; Rekap Nilai TKA XII TM A</span>
-          <a
-            href="https://instagram.com/mhmdikhsxn"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full border border-white/10 bg-[#1b1b1b] text-[#f5f7fa] font-semibold hover:border-white/30 hover:bg-[#151922] transition-colors"
-          >
-            <span>Created by @mhmdikhsxn</span>
-            <span aria-hidden="true">&nearr;</span>
-          </a>
-        </div>
-      </footer>
+      
 
       {/* Mobile Floating Capsule Bottom Tab Bar with Sliding Indicator */}
       <nav

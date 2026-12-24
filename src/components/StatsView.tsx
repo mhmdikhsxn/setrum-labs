@@ -149,9 +149,9 @@ export function StatsView() {
 </div>
 
       {/* 2. Editorial Split Canvas */}
-      <div className="grid grid-cols-1 lg:grid-cols-12 gap-3 items-start">
+      <div className="grid grid-cols-1 lg:grid-cols-12 gap-3 items-stretch">
         {/* Left: Subject Bullet & Range Matrix */}
-        <section className={`${canvasClass} lg:col-span-8`}>
+        <section className={`${canvasClass} lg:col-span-8 lg:sticky lg:top-[72px] self-start`}>
           <div className="px-5 py-3.5 border-b border-white/[0.06] flex flex-wrap items-center justify-between gap-3">
             <div className="flex items-center gap-3">
               <h2 className="text-sm font-medium text-[#f5f7fa]">
@@ -316,7 +316,7 @@ export function StatsView() {
         </section>
 
         {/* Right: Minimal Donut + Horizontal Histogram */}
-        <div className="lg:col-span-4 space-y-3 lg:sticky lg:top-[72px]">
+        <div className="lg:col-span-4 space-y-3">
           <section className={`${canvasClass} p-5 space-y-4`}>
             <div className="flex items-center justify-between">
               <h2 className="text-sm font-medium text-[#f5f7fa]">Predikat</h2>
@@ -404,9 +404,7 @@ export function StatsView() {
             </div>
           </section>
 
-          <section
-            className={`${canvasClass} p-5 h-full flex flex-col space-y-3`}
-          >
+          <section className={`${canvasClass} p-5 flex flex-col space-y-3`}>
             <div className="flex items-center justify-between">
               <h2 className="text-sm font-medium text-[#f5f7fa]">
                 Distribusi Rata-rata

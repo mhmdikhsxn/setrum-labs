@@ -72,7 +72,7 @@ export default async function DetailPage({ params }: DetailPageProps) {
         <section className="rounded-2xl pt-6 bg-none bg-[linear-gradient(180deg,rgba(0,0,0,0.42)_0%,rgba(0,0,0,0.25)_100%)]  sm:p-6">
          
 
-          <div className="text-center pb-6 mb-6 border-b border-white/[0.06]">
+          <div className="text-center pb-6 mb-6 md:-mb-2 border-b border-white/[0.06]">
             <h1
               className={`${unbounded.className} text-lg sm:text-2xl font-semibold tracking-tight text-[#f5f7fa]`}
             >

@@ -70,7 +70,7 @@ export default function HomePage() {
           </div>
 
           {/* Desktop Navigation (Home leftmost) */}
-          <nav className="hidden md:flex items-center gap-1">
+          <nav className="hidden md:flex items-center gap-1" aria-label="Navigasi utama desktop">
             {TABS.map((tab) => {
               const Icon = tab.icon;
               const isActive = activeTab === tab.id;
@@ -79,7 +79,7 @@ export default function HomePage() {
                   key={tab.id}
                   type="button"
                   onClick={() => handleTabChange(tab.id)}
-                  className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-semibold border transition-colors ${
+                  className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-semibold border transition-colors cursor-pointer ${
                     isActive
                       ? "bg-[#151922] text-[#f5f7fa] border-white/15"
                       : "bg-transparent text-[#9aa3b2] border-transparent hover:text-[#f5f7fa] hover:bg-[#1b1b1b]"
@@ -91,8 +91,6 @@ export default function HomePage() {
               );
             })}
           </nav>
-
-        
         </div>
       </header>
 
@@ -114,8 +112,6 @@ export default function HomePage() {
           {activeTab === "info" && <InfoView />}
         </div>
       </main>
-
-      
 
       {/* Mobile Floating Capsule Bottom Tab Bar with Sliding Indicator */}
       <nav
@@ -146,7 +142,7 @@ export default function HomePage() {
                 key={tab.id}
                 type="button"
                 onClick={() => handleTabChange(tab.id)}
-                className={`relative z-10 flex flex-col items-center justify-center py-2 rounded-full text-[10px] font-semibold transition-colors duration-200 ${
+                className={`relative z-10 flex flex-col items-center justify-center py-2 rounded-full text-[10px] font-semibold transition-colors duration-200 cursor-pointer ${
                   isActive ? "text-[#1b1b1b]" : "text-[#9aa3b2] hover:text-[#f5f7fa]"
                 }`}
               >

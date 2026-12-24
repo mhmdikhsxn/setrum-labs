@@ -50,10 +50,10 @@ export default async function DetailPage({ params }: DetailPageProps) {
   }
 
   return (
-    <div className="min-h-screen bg-[#07080b] text-[#f5f7fa] pb-12">
+    <div className="min-h-screen w-full bg-[#07080b] text-[#f5f7fa] pb-12">
       {/* Top Navbar */}
-      <header className="sticky top-0 z-30 border-b border-white/[0.07] bg-[#07080b]/95 backdrop-blur-md">
-        <div className="max-w-4xl mx-auto px-4 h-14 flex items-center justify-between gap-4">
+      <header className="sticky top-0 z-30 w-full border-b border-white/[0.07] bg-[#07080b]/95 backdrop-blur-md">
+        <div className="w-full max-w-[600px] mx-auto px-4 h-14 flex items-center justify-between gap-4">
           <Link
             href="/"
             className="inline-flex items-center gap-1.5 text-xs font-medium text-[#8e96a4] hover:text-[#f5f7fa] transition-colors"
@@ -67,11 +67,9 @@ export default async function DetailPage({ params }: DetailPageProps) {
         </div>
       </header>
 
-      <main className="max-w-4xl mx-auto px-4 py-5 space-y-3">
-     {/* Identity Card */}
-        <section className="rounded-2xl pt-6 bg-none bg-[linear-gradient(180deg,rgba(0,0,0,0.42)_0%,rgba(0,0,0,0.25)_100%)]  sm:p-6">
-         
-
+      <main className="w-full max-w-[600px] mx-auto px-4 py-5 space-y-3">
+        {/* Identity Card */}
+        <section className="rounded-2xl pt-6 bg-none bg-[linear-gradient(180deg,rgba(0,0,0,0.42)_0%,rgba(0,0,0,0.25)_100%)] sm:p-6">
           <div className="text-center pb-6 mb-6 md:-mb-2 border-b border-white/[0.06]">
             <h1
               className={`${unbounded.className} text-lg sm:text-2xl font-semibold tracking-tight text-[#f5f7fa]`}
@@ -88,11 +86,10 @@ export default async function DetailPage({ params }: DetailPageProps) {
               )}
             </div>
           </div>
-
         </section>
 
         {/* Stats Row */}
-        <section className="grid grid-cols-3 gap-3">
+        <section className="grid grid-cols-3 gap-3 text-center">
           <div className={`${canvasClass} px-4 py-4`}>
             <div className="text-xl sm:text-2xl font-semibold text-[#f5f7fa] tabular-nums mt-1">
               {student.avg.toFixed(2)}
@@ -121,9 +118,8 @@ export default async function DetailPage({ params }: DetailPageProps) {
           <CategoryBadge kategori="Kurang" label={`Kurang: ${student.kurangCount}`} size="md" />
         </section>
 
-      {/* Results Table */}
+        {/* Results Table */}
         <section className={`${canvasClass} overflow-hidden`}>
-        
           <div className="overflow-x-auto">
             <table className="w-full text-[13px] md:min-w-[420px]">
               <thead>
@@ -165,7 +161,7 @@ export default async function DetailPage({ params }: DetailPageProps) {
         </section>
 
         {/* Info Box */}
-        <section className={`pt-10 text-xs text-[#8e96a4] leading-relaxed`}>
+        <section className="pt-10 text-xs text-[#8e96a4] leading-relaxed">
           <div className="text-[11px] font-medium uppercase tracking-wider text-[#a1a1aa] mb-2">
             Informasi
           </div>
